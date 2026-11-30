@@ -569,6 +569,15 @@ examples:
       每篇实证论文都有的表格：每个模型一列，系数占一行，其下是**括号中的标准误**，用星号表示显著性，表尾列出观测数、R²、调整 R²、残差标准误和 F 统计量。这正是 R 的 `stargazer()` 输出的格式；这里用 **Great Tables**（`great_tables.GT`）构建，并按 *Econometrica* 等期刊的版式排版：衬线字体、小型大写的编号标题、只用横线（顶部、列标题下方、统计量上方、底部），不用竖线。
 
       背景是 Stojkov, Veljanovski & Warin (2024, *Post-Communist Economies*) 关于新兴欧洲经济增长、制度与政策因素的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：n = 220 个国家-年份（11 个经济体 × 20 年）。模型 (1) 只含制度变量，(2) 加入投资和贸易开放度，(3) 再加入通货膨胀和政府消费。解释变量已标准化，因此每个系数是解释变量变化一个标准差时增长率的变化（百分点）。模型用 `smf.ols()` 估计；表格由 `params`、`bse`、`pvalues`、`rsquared`、`fvalue` 等组装，`table.show()` 在浏览器中打开它。
+  academic-tables/summary-statistics:
+    title: "描述性统计表"
+    summary: "实证论文的“表 1”——按面板列出每个变量的 N、均值、标准差、最小值、中位数和最大值，并给出分组均值及其差异检验。"
+    description: |
+      在建立任何模型之前，论文先描述数据。此表给出每个变量的非缺失观测数、均值、标准差、最小值、中位数和最大值，并按**面板**分组（结果变量、个人特征、社会网络）。右侧部分比较论文关注的两组——这里是打算留下和打算移居的受访者——给出**均值差**及 Welch *t* 检验的星号，如同平衡表。
+
+      所有格式都由 **Great Tables** 本身完成，而不是用 Python 字符串：`fmt_integer()` 和 `fmt_number()`（用 `drop_trailing_zeros` 让 0/1 变量显示为 0 和 1）、用 `cols_merge()` 把星号接在差值后面、用 `sub_missing()` 留空单元格、由分组列生成的 `tab_stub()` 面板及 `tab_stub_indent()`，以及 `gtsave()`——当前导出 PNG 的方式（取代基于 Selenium 的 `save()`）。外观与本类别中的回归表一致：衬线字体、小型大写标题，只用横线。
+
+      背景是 Blakely & Warin (2012, *Global Economy Journal*) 关于欧洲移民决定是选择还是模仿的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：2,500 名调查受访者，其中约 6% 缺失家庭收入，因此各行的 N 不同。
 # Search topics of each data source (keys of data_sources.yaml), in this language.
 sources:
   anes96:

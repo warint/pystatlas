@@ -78,6 +78,7 @@
   <url><loc>https://warin.ca/pystatlas/inference-uncertainty/meta-analysis-forest/</loc></url>
   <url><loc>https://warin.ca/pystatlas/inference-uncertainty/funnel-plot/</loc></url>
   <url><loc>https://warin.ca/pystatlas/academic-tables/regression-table/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/academic-tables/summary-statistics/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/style.html</loc></url>
@@ -156,6 +157,7 @@
   <url><loc>https://warin.ca/pystatlas/fr/inference-uncertainty/meta-analysis-forest/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/inference-uncertainty/funnel-plot/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/academic-tables/regression-table/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/fr/academic-tables/summary-statistics/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/style.html</loc></url>
@@ -234,6 +236,7 @@
   <url><loc>https://warin.ca/pystatlas/ja/inference-uncertainty/meta-analysis-forest/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/inference-uncertainty/funnel-plot/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/academic-tables/regression-table/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/ja/academic-tables/summary-statistics/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/style.html</loc></url>
@@ -312,4 +315,5 @@
   <url><loc>https://warin.ca/pystatlas/zh/inference-uncertainty/meta-analysis-forest/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/inference-uncertainty/funnel-plot/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/academic-tables/regression-table/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/zh/academic-tables/summary-statistics/</loc></url>
 </urlset>

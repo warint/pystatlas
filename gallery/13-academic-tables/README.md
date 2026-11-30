@@ -5,5 +5,6 @@ Publication-ready tables — regression tables, summary statistics and model res
 | Chart | Description |
 |:--|:--|
 | [<img src="01-regression-table/plot.png" width="260">](01-regression-table/) | **[Regression table, stargazer style](01-regression-table/)**<br>Three nested OLS models side by side, with standard errors under the coefficients and fit statistics at the foot, typeset like a journal table.<br>`stargazer::stargazer(type = "html")` |
+| [<img src="02-summary-statistics/plot.png" width="260">](02-summary-statistics/) | **[Summary statistics table](02-summary-statistics/)**<br>The "Table 1" of an empirical paper — N, mean, SD, min, median and max per variable in panels, with group means and a test of their difference.<br>`modelsummary::datasummary_balance()` |
 
 [← All families](../../README.md) · [Browse on the website](https://warin.ca/pystatlas/academic-tables/)

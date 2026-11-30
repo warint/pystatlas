@@ -922,5 +922,20 @@
    "economic growth"
   ],
   "url": "academic-tables/regression-table/"
+ },
+ {
+  "title": "Summary statistics table",
+  "summary": "The \"Table 1\" of an empirical paper \u2014 N, mean, SD, min, median and max per variable in panels, with group means and a test of their difference.",
+  "r": "modelsummary::datasummary_balance()",
+  "category": "Academic tables",
+  "tags": [
+   "summary statistics",
+   "descriptive statistics",
+   "balance table",
+   "Welch t-test",
+   "great tables",
+   "migration"
+  ],
+  "url": "academic-tables/summary-statistics/"
  }
 ]

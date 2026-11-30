@@ -5,7 +5,7 @@
 <h1 align="center">PyStatlas</h1>
 
 <p align="center"><b>A Python gallery of statistical graphics for the social sciences.</b><br>
-62 charts · 13 families · copy‑paste Python code · inspired by the R Graph Gallery, <code>ggstats</code> and <code>ggstatsplot</code>.</p>
+63 charts · 13 families · copy‑paste Python code · inspired by the R Graph Gallery, <code>ggstats</code> and <code>ggstatsplot</code>.</p>
 
 <p align="center">
   <a href="https://warin.ca/pystatlas/"><b>Browse the gallery →</b></a><br>
@@ -52,7 +52,7 @@ Browse the folders right here on GitHub, or visit the [website](https://warin.ca
 | [<img src="gallery/08-time-series/01-stl-decomposition/plot.png" width="220">](gallery/08-time-series/) | **[Time series](gallery/08-time-series/)** — Decomposition, autocorrelation, forecasts with prediction intervals and change over time.<br><sub>[STL decomposition](gallery/08-time-series/01-stl-decomposition/) · [ACF and PACF](gallery/08-time-series/02-acf-pacf/) · [SARIMA forecast](gallery/08-time-series/03-arima-forecast/) · [Seasonal subseries plot](gallery/08-time-series/04-seasonal-subseries/)</sub> |
 | [<img src="gallery/09-multivariate/01-pca-biplot/plot.png" width="220">](gallery/09-multivariate/) | **[Multivariate & clustering](gallery/09-multivariate/)** — PCA biplots, scree plots, clustering and heatmaps for high-dimensional data.<br><sub>[PCA biplot](gallery/09-multivariate/01-pca-biplot/) · [Scree plot](gallery/09-multivariate/02-scree-plot/) · [Silhouette plot for k-means](gallery/09-multivariate/03-silhouette-clusters/) · [Clustered heatmap](gallery/09-multivariate/04-clustered-heatmap/)</sub> |
 | [<img src="gallery/10-inference-uncertainty/01-bootstrap-distribution/plot.png" width="220">](gallery/10-inference-uncertainty/) | **[Inference & uncertainty](gallery/10-inference-uncertainty/)** — Bootstrap, confidence intervals, power, agreement and meta-analysis forest plots.<br><sub>[Bootstrap distribution](gallery/10-inference-uncertainty/01-bootstrap-distribution/) · [What a 95% confidence interval means](gallery/10-inference-uncertainty/02-confidence-intervals/) · [Power curve](gallery/10-inference-uncertainty/03-power-curve/) · [Bland–Altman plot](gallery/10-inference-uncertainty/04-bland-altman/) · [Meta-analysis forest plot](gallery/10-inference-uncertainty/05-meta-analysis-forest/) · [Funnel plot](gallery/10-inference-uncertainty/06-funnel-plot/)</sub> |
-| [<img src="gallery/13-academic-tables/01-regression-table/plot.png" width="220">](gallery/13-academic-tables/) | **[Academic tables](gallery/13-academic-tables/)** — Publication-ready tables — regression tables, summary statistics and model results typeset like a journal page, with Great Tables. stargazer for Python.<br><sub>[Regression table, stargazer style](gallery/13-academic-tables/01-regression-table/)</sub> |
+| [<img src="gallery/13-academic-tables/01-regression-table/plot.png" width="220">](gallery/13-academic-tables/) | **[Academic tables](gallery/13-academic-tables/)** — Publication-ready tables — regression tables, summary statistics and model results typeset like a journal page, with Great Tables. stargazer for Python.<br><sub>[Regression table, stargazer style](gallery/13-academic-tables/01-regression-table/) · [Summary statistics table](gallery/13-academic-tables/02-summary-statistics/)</sub> |
 
 ## Research behind the examples
 
@@ -80,7 +80,7 @@ Browse the folders right here on GitHub, or visit the [website](https://warin.ca
 | [Hadengue & Warin (2014), specialisation and convergence in Brazil, China and India](https://doi.org/10.7202/1027869ar) | [Pairs plot with correlations](gallery/04-correlation/03-pairs-plot/) |
 | Dedinec, Stojkov, Warin & Kocarev (2026), the development compression trap | [Correlogram with clustering](gallery/04-correlation/04-correlogram-bubble/) |
 | [Stojkov, Veljanovski & Warin (2024), European integration and growth in emerging Europe](https://doi.org/10.1080/14631377.2024.2376974) | [Coefficient plot](gallery/05-regression-models/01-coefficient-plot/) · [Regression table, stargazer style](gallery/13-academic-tables/01-regression-table/) |
-| [Blakely & Warin (2012), the decision to migrate in Europe](https://doi.org/10.1515/1524-5861.1818) | [Odds-ratio forest plot](gallery/05-regression-models/02-odds-ratio-forest/) |
+| [Blakely & Warin (2012), the decision to migrate in Europe](https://doi.org/10.1515/1524-5861.1818) | [Odds-ratio forest plot](gallery/05-regression-models/02-odds-ratio-forest/) · [Summary statistics table](gallery/13-academic-tables/02-summary-statistics/) |
 | [Stojkov & Warin (2018), EU membership and FDI](https://doi.org/10.1080/10669868.2018.1431579) | [Comparing nested models](gallery/05-regression-models/03-compare-models/) |
 | [Kouloukoui, de Marcellis-Warin & Warin (2025), public perceptions of AI](https://doi.org/10.1007/s00146-025-02232-x) | [Predicted probabilities](gallery/05-regression-models/04-predicted-probabilities/) |
 | [Stojkov & Warin (2021), foreign capital and domestic funding conditions](https://doi.org/10.1142/s2194565921500081) | [Interaction effects](gallery/05-regression-models/05-interaction-effects/) |
