@@ -954,5 +954,22 @@
    "fake news"
   ],
   "url": "academic-tables/ml-model-comparison/"
+ },
+ {
+  "title": "Panel data regression table",
+  "summary": "Pooled OLS, random effects, country fixed effects and two-way fixed effects side by side, with clustered standard errors, fixed-effect indicators and a Hausman test.",
+  "r": "fixest::etable()",
+  "category": "Academic tables",
+  "tags": [
+   "panel data",
+   "fixed effects",
+   "random effects",
+   "Hausman test",
+   "clustered standard errors",
+   "linearmodels",
+   "great tables",
+   "FDI"
+  ],
+  "url": "academic-tables/panel-regression/"
  }
 ]

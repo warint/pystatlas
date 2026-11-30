@@ -55,7 +55,7 @@ LIB_NAMES = {
     "seaborn": "seaborn", "scipy": "SciPy", "statsmodels": "statsmodels",
     "sklearn": "scikit-learn", "lifelines": "lifelines", "shap": "SHAP",
     "geopandas": "GeoPandas", "libpysal": "libpysal", "esda": "esda", "shapely": "Shapely",
-    "great_tables": "Great Tables",
+    "great_tables": "Great Tables", "linearmodels": "linearmodels",
 }
 
 RUNNER = r"""

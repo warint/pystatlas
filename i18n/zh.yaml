@@ -587,6 +587,15 @@ examples:
       最后一列检验差距是否真实。各折共享大部分训练数据，因此对各折做简单的配对 *t* 检验过于乐观；**Nadeau–Bengio 校正重抽样 *t* 检验**把方差放大 1/J + n_test/n_train 倍，是常用的修正方法。它把每个模型的 AUC 与最优模型比较。
 
       背景是 Melchior, Warin & Oliveira (2025) 关于在 Facebook 上识别假新闻的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：1,500 条帖子，由其文本、来源和传播的八个特征描述，并加入交互和阈值，让树集成模型有可发现的结构。模型来自 **scikit-learn**（`cross_validate` 配合 `RepeatedStratifiedKFold`）；表格用 **Great Tables** 构建：`fmt_number()` 格式化数字（其 `pattern` 参数把最优均值加粗），`cols_merge()` 把每个标准差放在均值下方，`tab_stub()` 按模型族分组，`gtsave()` 导出 PNG。
+  academic-tables/panel-regression:
+    title: "面板数据回归表"
+    summary: "混合 OLS、随机效应、国家固定效应和双向固定效应并排，附聚类标准误、固定效应标识和豪斯曼检验。"
+    description: |
+      使用国家-年份数据的应用经济学的主力表格。同一回归用四种方式估计：忽略面板结构的**混合 OLS**；把各国水平视为随机噪声的**随机效应**；只保留各国内部变化的**国家固定效应**；以及同时吸收某一年所有国家共同冲击的**双向固定效应**。标准误**按国家聚类**，表尾说明每列包含哪些固定效应、使用了多少观测和国家，以及组内 R² 和总体 R²。
+
+      比较各列正是关键。这里，制度质量在那些因其他长期原因吸引更多 FDI 的国家中更高，因此混合 OLS 和随机效应的系数向上偏误；固定效应列消除了这种偏误。**稳健豪斯曼检验**拒绝随机效应、支持固定效应：这是 Mundlak 版本，把每个解释变量的国家均值加入随机效应模型，并用聚类协方差对它们做联合检验（经典豪斯曼公式可能为负，且忽略聚类）。可混合性 F 检验拒绝混合模型。与 `fixest` 和 Stata 一样，当固定效应吸收常数项时不报告常数项。
+
+      背景是 Stojkov & Warin (2018, *Journal of East-West Business*) 关于转型经济体中欧盟成员身份与外国直接投资的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：28 个经济体观测 18 年，FDI 流入以占 GDP 的百分比表示。模型来自 **linearmodels**（`PooledOLS`、`RandomEffects`，以及含 `EntityEffects` 和 `TimeEffects` 的 `PanelOLS`，用 `cov_type="clustered"` 估计，Mundlak 检验用 `wald_test()`）；表格用 **Great Tables** 构建，采用与本类别其他表格相同的期刊版式。
 # Search topics of each data source (keys of data_sources.yaml), in this language.
 sources:
   anes96:
