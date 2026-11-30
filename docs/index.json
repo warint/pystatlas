@@ -906,5 +906,21 @@
    "Pygmalion effect"
   ],
   "url": "inference-uncertainty/funnel-plot/"
+ },
+ {
+  "title": "Regression table, stargazer style",
+  "summary": "Three nested OLS models side by side, with standard errors under the coefficients and fit statistics at the foot, typeset like a journal table.",
+  "r": "stargazer::stargazer(type = \"html\")",
+  "category": "Academic tables",
+  "tags": [
+   "regression table",
+   "stargazer",
+   "OLS",
+   "nested models",
+   "standard errors",
+   "great tables",
+   "economic growth"
+  ],
+  "url": "academic-tables/regression-table/"
  }
 ]

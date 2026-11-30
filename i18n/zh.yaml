@@ -123,6 +123,9 @@ categories:
   spatial-data:
     title: "空间数据"
     summary: "邻近地区的数值越高，某地的数值是否也越高？空间权重、全局与局部空间自相关，以及聚集的范围——基于示意性的五大湖–圣劳伦斯走廊。"
+  academic-tables:
+    title: "学术表格"
+    summary: "可直接用于发表的表格——回归表、描述性统计和模型结果，用 Great Tables 排成期刊版式。Python 版的 stargazer。"
 examples:
   distributions/histogram-density:
     title: "带密度曲线的直方图"
@@ -559,6 +562,13 @@ examples:
       灰色带是空间随机性下 I 的 95% 范围，由每一阶的 999 次置换得到；带外的点在不存在空间结构时不太可能出现。比较的是两个变量：受低水位影响的程度，它沿水道的长段延伸；以及受贸易影响的制造业就业比例，它紧密聚集在少数几个工业城市周围。
 
       数据为**模拟数据**，背景设定为 GVCdtLab——CIRANO 关于五大湖–圣劳伦斯贸易与运输走廊的数字孪生：沿一条从德卢斯和芝加哥通往圣劳伦斯湾的示意性水道分布的 276 个六边形区域，每个区域有一个 0–100 的指数，衡量其航运受低水位影响的程度。这些区域和数值都不是该实验室的数据或结果。权重为 `libpysal.weights.higher_order` 给出的高阶后式邻接并经行标准化；I 来自 `esda.Moran`。
+  academic-tables/regression-table:
+    title: "stargazer 风格的回归表"
+    summary: "三个嵌套 OLS 模型并排，系数下方是标准误，表尾是拟合统计量，按期刊表格排版。"
+    description: |
+      每篇实证论文都有的表格：每个模型一列，系数占一行，其下是**括号中的标准误**，用星号表示显著性，表尾列出观测数、R²、调整 R²、残差标准误和 F 统计量。这正是 R 的 `stargazer()` 输出的格式；这里用 **Great Tables**（`great_tables.GT`）构建，并按 *Econometrica* 等期刊的版式排版：衬线字体、小型大写的编号标题、只用横线（顶部、列标题下方、统计量上方、底部），不用竖线。
+
+      背景是 Stojkov, Veljanovski & Warin (2024, *Post-Communist Economies*) 关于新兴欧洲经济增长、制度与政策因素的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：n = 220 个国家-年份（11 个经济体 × 20 年）。模型 (1) 只含制度变量，(2) 加入投资和贸易开放度，(3) 再加入通货膨胀和政府消费。解释变量已标准化，因此每个系数是解释变量变化一个标准差时增长率的变化（百分点）。模型用 `smf.ols()` 估计；表格由 `params`、`bse`、`pvalues`、`rsquared`、`fvalue` 等组装，`table.show()` 在浏览器中打开它。
 # Search topics of each data source (keys of data_sources.yaml), in this language.
 sources:
   anes96:

@@ -27,6 +27,7 @@ thanks:
     libpysal: https://pysal.org/libpysal/
     esda: https://pysal.org/esda/
     Shapely: https://shapely.readthedocs.io
+    Great Tables: https://posit-dev.github.io/great-tables/
   datasets:
     - name: "All research and data sources, with full references — see “Research and data sources” below"
       url: "#data"

@@ -55,6 +55,7 @@ LIB_NAMES = {
     "seaborn": "seaborn", "scipy": "SciPy", "statsmodels": "statsmodels",
     "sklearn": "scikit-learn", "lifelines": "lifelines", "shap": "SHAP",
     "geopandas": "GeoPandas", "libpysal": "libpysal", "esda": "esda", "shapely": "Shapely",
+    "great_tables": "Great Tables",
 }
 
 RUNNER = r"""
@@ -72,6 +73,14 @@ def _show(*a, **k):
     _saved.append(out)
     plt.close("all")
 plt.show = _show
+try:                                  # tables: GT.show() saves the table as the figure
+    from great_tables import GT
+    def _gt_show(self, *a, **k):
+        self.gtsave(out, zoom=2)          # headless Chrome via nokap
+        _saved.append(out)
+    GT.show = _gt_show
+except ImportError:
+    pass
 src = open(sys.argv[1], encoding="utf-8").read()
 exec(compile(src, sys.argv[1], "exec"), {"__name__": "__main__"})
 if not _saved:

@@ -13,3 +13,4 @@ esda>=2.10
 pyyaml>=6.0
 pillow>=10.0
 pygments>=2.17
+great_tables>=1.2

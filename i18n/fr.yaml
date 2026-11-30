@@ -123,6 +123,9 @@ categories:
   spatial-data:
     title: "Données spatiales"
     summary: "Une valeur est-elle plus élevée là où celle des voisins l'est aussi ? Pondérations spatiales, autocorrélation spatiale globale et locale, et portée des regroupements — le long d'un corridor Grands Lacs–Saint-Laurent schématique."
+  academic-tables:
+    title: "Tableaux académiques"
+    summary: "Des tableaux prêts à publier — tableaux de régression, statistiques descriptives et résultats de modèles composés comme dans une revue, avec Great Tables. stargazer pour Python."
 examples:
   distributions/histogram-density:
     title: "Histogramme avec densité"
@@ -559,6 +562,13 @@ examples:
       La bande grise est l'intervalle à 95 % de I sous l'hypothèse d'aléa spatial, tiré de 999 permutations à chaque ordre ; les points hors de la bande sont peu probables en l'absence de structure spatiale. Deux variables sont comparées : l'exposition aux bas niveaux d'eau, qui suit de longs tronçons de la voie navigable, et la part des emplois manufacturiers exposés au commerce, très regroupée autour de quelques villes industrielles.
 
       Les données sont **simulées**, dans le contexte du GVCdtLab, le jumeau numérique du CIRANO consacré au corridor de commerce et de transport Grands Lacs–Saint-Laurent : 276 zones hexagonales le long d'une voie navigable schématique allant de Duluth et Chicago au golfe du Saint-Laurent, chacune dotée d'un indice de 0 à 100 mesurant l'exposition de sa navigation aux bas niveaux d'eau. Ni les zones ni les valeurs ne sont des données ou des résultats du laboratoire. Les pondérations sont des contiguïtés de type reine d'ordre supérieur, tirées de `libpysal.weights.higher_order` et standardisées par ligne ; I vient de `esda.Moran`.
+  academic-tables/regression-table:
+    title: "Tableau de régression, style stargazer"
+    summary: "Trois modèles MCO emboîtés côte à côte, les erreurs types sous les coefficients et les statistiques d'ajustement en pied de tableau, composés comme dans une revue."
+    description: |
+      Le tableau que contient tout article empirique : une colonne par modèle, le coefficient sur une ligne et son **erreur type entre parenthèses** en dessous, des étoiles pour la significativité, puis le nombre d'observations, le R², le R² ajusté, l'erreur type des résidus et la statistique F en pied de tableau. C'est ce qu'imprime `stargazer()` en R ; ici, le tableau est construit avec **Great Tables** (`great_tables.GT`) et mis en forme comme dans les revues telles qu'*Econometrica* : police à empattements, titre numéroté en petites capitales, filets horizontaux seulement (en haut, sous les intitulés de colonnes, au-dessus des statistiques, en bas) et aucun filet vertical.
+
+      Le contexte est celui de Stojkov, Veljanovski & Warin (2024, *Post-Communist Economies*) : la croissance dans l'Europe émergente, les institutions et les facteurs de politique économique. Les données sont **simulées** à des fins d'illustration — ce ne sont ni les données ni les résultats de l'article : n = 220 années-pays (11 économies × 20 ans). Le modèle (1) ne contient que les variables institutionnelles, le (2) ajoute l'investissement et l'ouverture commerciale, le (3) l'inflation et la consommation publique. Les prédicteurs sont standardisés : chaque coefficient est la variation de la croissance (en points de pourcentage) pour une variation d'un écart type. Les modèles sont ajustés avec `smf.ols()` ; le tableau est assemblé à partir de `params`, `bse`, `pvalues`, `rsquared`, `fvalue`, etc., et `table.show()` l'ouvre dans le navigateur.
 # Search topics of each data source (keys of data_sources.yaml), in this language.
 sources:
   anes96:

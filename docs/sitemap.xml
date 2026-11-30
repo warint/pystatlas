@@ -15,6 +15,7 @@
   <url><loc>https://warin.ca/pystatlas/time-series/</loc></url>
   <url><loc>https://warin.ca/pystatlas/multivariate/</loc></url>
   <url><loc>https://warin.ca/pystatlas/inference-uncertainty/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/academic-tables/</loc></url>
   <url><loc>https://warin.ca/pystatlas/machine-learning/confusion-matrix/</loc></url>
   <url><loc>https://warin.ca/pystatlas/machine-learning/precision-recall/</loc></url>
   <url><loc>https://warin.ca/pystatlas/machine-learning/learning-curve/</loc></url>
@@ -76,6 +77,7 @@
   <url><loc>https://warin.ca/pystatlas/inference-uncertainty/bland-altman/</loc></url>
   <url><loc>https://warin.ca/pystatlas/inference-uncertainty/meta-analysis-forest/</loc></url>
   <url><loc>https://warin.ca/pystatlas/inference-uncertainty/funnel-plot/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/academic-tables/regression-table/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/style.html</loc></url>
@@ -91,6 +93,7 @@
   <url><loc>https://warin.ca/pystatlas/fr/time-series/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/multivariate/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/inference-uncertainty/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/fr/academic-tables/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/machine-learning/confusion-matrix/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/machine-learning/precision-recall/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/machine-learning/learning-curve/</loc></url>
@@ -152,6 +155,7 @@
   <url><loc>https://warin.ca/pystatlas/fr/inference-uncertainty/bland-altman/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/inference-uncertainty/meta-analysis-forest/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/inference-uncertainty/funnel-plot/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/fr/academic-tables/regression-table/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/style.html</loc></url>
@@ -167,6 +171,7 @@
   <url><loc>https://warin.ca/pystatlas/ja/time-series/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/multivariate/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/inference-uncertainty/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/ja/academic-tables/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/machine-learning/confusion-matrix/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/machine-learning/precision-recall/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/machine-learning/learning-curve/</loc></url>
@@ -228,6 +233,7 @@
   <url><loc>https://warin.ca/pystatlas/ja/inference-uncertainty/bland-altman/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/inference-uncertainty/meta-analysis-forest/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/inference-uncertainty/funnel-plot/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/ja/academic-tables/regression-table/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/style.html</loc></url>
@@ -243,6 +249,7 @@
   <url><loc>https://warin.ca/pystatlas/zh/time-series/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/multivariate/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/inference-uncertainty/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/zh/academic-tables/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/machine-learning/confusion-matrix/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/machine-learning/precision-recall/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/machine-learning/learning-curve/</loc></url>
@@ -304,4 +311,5 @@
   <url><loc>https://warin.ca/pystatlas/zh/inference-uncertainty/bland-altman/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/inference-uncertainty/meta-analysis-forest/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/inference-uncertainty/funnel-plot/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/zh/academic-tables/regression-table/</loc></url>
 </urlset>
