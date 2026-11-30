@@ -578,6 +578,15 @@ examples:
       所有格式都由 **Great Tables** 本身完成，而不是用 Python 字符串：`fmt_integer()` 和 `fmt_number()`（用 `drop_trailing_zeros` 让 0/1 变量显示为 0 和 1）、用 `cols_merge()` 把星号接在差值后面、用 `sub_missing()` 留空单元格、由分组列生成的 `tab_stub()` 面板及 `tab_stub_indent()`，以及 `gtsave()`——当前导出 PNG 的方式（取代基于 Selenium 的 `save()`）。外观与本类别中的回归表一致：衬线字体、小型大写标题，只用横线。
 
       背景是 Blakely & Warin (2012, *Global Economy Journal*) 关于欧洲移民决定是选择还是模仿的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：2,500 名调查受访者，其中约 6% 缺失家庭收入，因此各行的 N 不同。
+  academic-tables/ml-model-comparison:
+    title: "机器学习模型比较表"
+    summary: "用重复交叉验证比较五个分类器——区分度、分类和校准指标以均值（标准差）表示，最优值加粗，并对 AUC 差距做校正检验。"
+    description: |
+      应用机器学习论文中“模型”一节的收尾表格：每个学习器一行，按模型族分组，每个指标一列——**区分度**（ROC AUC、平均精确率）、阈值 0.5 下的**分类**（准确率、F1）和**校准**（Brier 分数、对数损失）。每个单元格是重复 4 次的 5 折交叉验证的均值，括号中是 20 个折的标准差；每列的最优值加粗（两个校准损失取最小值）。
+
+      最后一列检验差距是否真实。各折共享大部分训练数据，因此对各折做简单的配对 *t* 检验过于乐观；**Nadeau–Bengio 校正重抽样 *t* 检验**把方差放大 1/J + n_test/n_train 倍，是常用的修正方法。它把每个模型的 AUC 与最优模型比较。
+
+      背景是 Melchior, Warin & Oliveira (2025) 关于在 Facebook 上识别假新闻的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：1,500 条帖子，由其文本、来源和传播的八个特征描述，并加入交互和阈值，让树集成模型有可发现的结构。模型来自 **scikit-learn**（`cross_validate` 配合 `RepeatedStratifiedKFold`）；表格用 **Great Tables** 构建：`fmt_number()` 格式化数字（其 `pattern` 参数把最优均值加粗），`cols_merge()` 把每个标准差放在均值下方，`tab_stub()` 按模型族分组，`gtsave()` 导出 PNG。
 # Search topics of each data source (keys of data_sources.yaml), in this language.
 sources:
   anes96:

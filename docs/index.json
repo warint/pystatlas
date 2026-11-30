@@ -937,5 +937,22 @@
    "migration"
   ],
   "url": "academic-tables/summary-statistics/"
+ },
+ {
+  "title": "Machine learning model comparison table",
+  "summary": "Five classifiers compared on repeated cross-validation \u2014 discrimination, classification and calibration metrics as mean (SD), best in bold, with corrected tests of the AUC gap.",
+  "r": "tidymodels::workflow_map() + collect_metrics()",
+  "category": "Academic tables",
+  "tags": [
+   "machine learning",
+   "model comparison",
+   "cross-validation",
+   "AUC",
+   "Brier score",
+   "corrected t-test",
+   "great tables",
+   "fake news"
+  ],
+  "url": "academic-tables/ml-model-comparison/"
  }
 ]
