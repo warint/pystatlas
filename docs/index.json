@@ -971,5 +971,22 @@
    "FDI"
   ],
   "url": "academic-tables/panel-regression/"
+ },
+ {
+  "title": "Difference-in-differences table",
+  "summary": "Staggered adoption estimated four ways \u2014 two-way fixed effects, with controls, Gardner's two-stage DiD and Wooldridge's extended TWFE \u2014 with a pre-trend test and the true effect for comparison.",
+  "r": "fixest::etable() + did2s::did2s() + etwfe::etwfe()",
+  "category": "Academic tables",
+  "tags": [
+   "difference-in-differences",
+   "staggered adoption",
+   "two-way fixed effects",
+   "did2s",
+   "event study",
+   "pyfixest",
+   "great tables",
+   "antitrust"
+  ],
+  "url": "academic-tables/difference-in-differences/"
  }
 ]

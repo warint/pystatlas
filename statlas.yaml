@@ -29,6 +29,7 @@ thanks:
     Shapely: https://shapely.readthedocs.io
     Great Tables: https://posit-dev.github.io/great-tables/
     linearmodels: https://bashtage.github.io/linearmodels/
+    pyfixest: https://pyfixest.com
   datasets:
     - name: "All research and data sources, with full references — see “Research and data sources” below"
       url: "#data"

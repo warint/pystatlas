@@ -81,6 +81,7 @@
   <url><loc>https://warin.ca/pystatlas/academic-tables/summary-statistics/</loc></url>
   <url><loc>https://warin.ca/pystatlas/academic-tables/ml-model-comparison/</loc></url>
   <url><loc>https://warin.ca/pystatlas/academic-tables/panel-regression/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/academic-tables/difference-in-differences/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/style.html</loc></url>
@@ -162,6 +163,7 @@
   <url><loc>https://warin.ca/pystatlas/fr/academic-tables/summary-statistics/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/academic-tables/ml-model-comparison/</loc></url>
   <url><loc>https://warin.ca/pystatlas/fr/academic-tables/panel-regression/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/fr/academic-tables/difference-in-differences/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/style.html</loc></url>
@@ -243,6 +245,7 @@
   <url><loc>https://warin.ca/pystatlas/ja/academic-tables/summary-statistics/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/academic-tables/ml-model-comparison/</loc></url>
   <url><loc>https://warin.ca/pystatlas/ja/academic-tables/panel-regression/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/ja/academic-tables/difference-in-differences/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/about.html</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/style.html</loc></url>
@@ -324,4 +327,5 @@
   <url><loc>https://warin.ca/pystatlas/zh/academic-tables/summary-statistics/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/academic-tables/ml-model-comparison/</loc></url>
   <url><loc>https://warin.ca/pystatlas/zh/academic-tables/panel-regression/</loc></url>
+  <url><loc>https://warin.ca/pystatlas/zh/academic-tables/difference-in-differences/</loc></url>
 </urlset>

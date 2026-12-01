@@ -596,6 +596,15 @@ examples:
       比较各列正是关键。这里，制度质量在那些因其他长期原因吸引更多 FDI 的国家中更高，因此混合 OLS 和随机效应的系数向上偏误；固定效应列消除了这种偏误。**稳健豪斯曼检验**拒绝随机效应、支持固定效应：这是 Mundlak 版本，把每个解释变量的国家均值加入随机效应模型，并用聚类协方差对它们做联合检验（经典豪斯曼公式可能为负，且忽略聚类）。可混合性 F 检验拒绝混合模型。与 `fixest` 和 Stata 一样，当固定效应吸收常数项时不报告常数项。
 
       背景是 Stojkov & Warin (2018, *Journal of East-West Business*) 关于转型经济体中欧盟成员身份与外国直接投资的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：28 个经济体观测 18 年，FDI 流入以占 GDP 的百分比表示。模型来自 **linearmodels**（`PooledOLS`、`RandomEffects`，以及含 `EntityEffects` 和 `TimeEffects` 的 `PanelOLS`，用 `cov_type="clustered"` 估计，Mundlak 检验用 `wald_test()`）；表格用 **Great Tables** 构建，采用与本类别其他表格相同的期刊版式。
+  academic-tables/difference-in-differences:
+    title: "双重差分表"
+    summary: "用四种方法估计交错采用——双向固定效应、加控制变量、Gardner 两阶段 DiD 和 Wooldridge 扩展 TWFE——并附平行趋势前检验和用于比较的真实效应。"
+    description: |
+      双重差分（DiD）比较采用某项处理的单位与未采用单位的结果变化。当各单位在**不同时间**采用、且效应**随时间增大**时，教科书式的双向固定效应（TWFE）回归会有偏：它把已处理的单位当作后采用单位的对照，这些“禁止的比较”会拉低估计值。第 (1) 和 (2) 列是不加和加控制变量的 TWFE。第 (3) 列是 **Gardner 两阶段 DiD**（`did2s`），只用未处理观测估计固定效应，再把残差化的结果对处理变量回归；第 (4) 列是 **Wooldridge 扩展 TWFE**，对每个采用批次 × 季度估计一个效应，并按处理观测加权平均（标准误用 delta 方法）。两者都对效应异质性稳健。
+
+      由于数据是模拟的，注释给出了**处理组的真实平均效应**，从而可以看出 TWFE 列的偏误。表尾报告**平行趋势前检验**，按 Borusyak、Jaravel 和 Spiess 推荐的方式进行：只用未处理观测，在固定效应模型中加入采用前五个季度的虚拟变量并做联合检验。标准误按市场聚类。
+
+      背景是 Marty & Warin (2025) 关于算法合谋与反垄断的研究。数据为说明用的**模拟数据**，*并非*论文的数据或结果：150 个地方燃油零售市场、24 个季度，其中 60% 市场的加油站在三批中的某一批采用算法定价软件；结果变量是每升以分计的零售毛利。四个模型都来自 **pyfixest**（`feols()`、`did2s()`、`wald_test()`），即 R 的 `fixest` 的 Python 版本；表格用 **Great Tables** 按本类别的期刊版式构建。
 # Search topics of each data source (keys of data_sources.yaml), in this language.
 sources:
   anes96:
