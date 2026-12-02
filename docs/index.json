@@ -988,5 +988,24 @@
    "antitrust"
   ],
   "url": "academic-tables/difference-in-differences/"
+ },
+ {
+  "title": "Instrumental variables table",
+  "summary": "OLS against 2SLS, LIML and GMM, with the second stage and the first stage in two panels and the usual diagnostics \u2014 first-stage F, partial R\u00b2, endogeneity and overidentification tests.",
+  "r": "fixest::etable() + ivreg::ivreg()",
+  "category": "Academic tables",
+  "tags": [
+   "instrumental variables",
+   "2SLS",
+   "LIML",
+   "GMM",
+   "first stage",
+   "weak instruments",
+   "endogeneity",
+   "linearmodels",
+   "great tables",
+   "optimum currency area"
+  ],
+  "url": "academic-tables/instrumental-variables/"
  }
 ]
